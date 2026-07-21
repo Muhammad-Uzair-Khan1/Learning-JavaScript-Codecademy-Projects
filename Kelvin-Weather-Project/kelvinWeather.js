@@ -14,7 +14,4 @@ temperature in fahrenheit scale usually has decimal value, To enusre the
   fahrenheit temperature remains an integar, We use the floor method in
    math object to round the Fahrenhiet Temprature */
 console.log(`The temperature is ${Fahrenheit} degrees Fahrenheit.`);
-git config --global user.name "Uzair Khan"
-git congfig --global user.email "Muhammaduzairkhan486@gmail.com"
-
  
